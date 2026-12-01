@@ -34,6 +34,9 @@ export const authority = [
   "GIMI Professional in Innovation",
   "Facilitador WakeUpBrain",
   "Experiencia con empresas, universidades y programas de formación",
+  "Evaluador de exámenes privados · UDV",
+  "Facilitador del Reto Nacional de Innovación · Fundación Bi",
+  "Entrevistado por una universidad de Colombia",
 ];
 
 export const problem = {
@@ -156,6 +159,126 @@ export const experience = {
       alt: "Marcello Sisniega hablando con micrófono frente a una audiencia durante una conferencia",
     },
   ],
+};
+
+export type TrayectoriaImage = {
+  src: string;
+  alt: string;
+  // CSS object-position so the person stays in frame when the photo is cropped.
+  position?: string;
+};
+
+export type Milestone = {
+  tag: string;
+  title: string;
+  body: string;
+  wide?: boolean;
+  images: TrayectoriaImage[];
+};
+
+export const trayectoria = {
+  eyebrow: "Trayectoria",
+  title: "Aulas, jurados, escenarios y programas nacionales.",
+  body: "Docencia, evaluación académica, facilitación y presencia en los espacios donde se discute el futuro de la innovación y el diseño en Guatemala y fuera de ella.",
+  stats: [
+    { value: "3", label: "Universidades: URL, UDV y una universidad en Colombia" },
+    { value: "2", label: "Programas nacionales: Reto Nacional de Innovación y Pilas Con Tu Futuro" },
+    { value: "38 min", label: "De entrevista internacional como profesional del diseño industrial" },
+  ],
+  interview: {
+    tag: "Entrevista internacional · Colombia",
+    title: "Entrevistado como profesional del diseño industrial por una universidad de Colombia",
+    body: "Desde Colombia, estudiantes de Diseño Industrial buscaron a Marcello para conocer de primera mano cómo se ejerce el diseño en Guatemala: su formación, su recorrido profesional, los retos del sector y el papel de la inteligencia artificial en la carrera.",
+    meta: "Noviembre 2026 · Google Meet · 38 minutos",
+    topics: [
+      "Formación académica",
+      "Trayectoria profesional",
+      "Diseño industrial en Guatemala",
+      "Retos e inteligencia artificial",
+      "Consejos para estudiantes",
+    ],
+    image: {
+      src: "/images/trayectoria/entrevista-colombia.jpg",
+      alt: "Captura de la videollamada de la entrevista: la entrevistadora desde Colombia y Marcello Sisniega en la esquina de la pantalla",
+    },
+  },
+  milestones: [
+    {
+      tag: "Docencia · Universidad Rafael Landívar",
+      title: "Docente universitario en la URL",
+      body: "Formando a nuevas generaciones de diseñadores en la Universidad Rafael Landívar, entre pizarrones, murales y proyectos reales.",
+      wide: true,
+      images: [
+        { src: "/images/trayectoria/url-docencia-pizarron.jpg", alt: "Marcello Sisniega frente al pizarrón de un aula de la Universidad Rafael Landívar", position: "50% 35%" },
+        { src: "/images/trayectoria/url-docencia-mural.jpg", alt: "Marcello Sisniega sentado frente a un mural de colores en la Universidad Rafael Landívar", position: "60% 40%" },
+        { src: "/images/trayectoria/url-docencia-mapa.jpg", alt: "Marcello Sisniega sentado frente a un mapamundi iluminado en un aula de la Universidad Rafael Landívar", position: "50% 50%" },
+        { src: "/images/trayectoria/url-docencia-pizarron-2.jpg", alt: "Marcello Sisniega señalando el pizarrón durante una clase en la Universidad Rafael Landívar", position: "40% 45%" },
+      ],
+    },
+    {
+      tag: "Design Week GT",
+      title: "Invitado a la Design Week Guatemala",
+      body: "Con el honor de ver a sus estudiantes exponer sus propios trabajos de diseño.",
+      images: [
+        { src: "/images/trayectoria/design-week-gt-2.jpg", alt: "Marcello Sisniega con dos de sus estudiantes en la exhibición de la Design Week Guatemala", position: "50% 40%" },
+        { src: "/images/trayectoria/design-week-gt-1.jpg", alt: "Marcello Sisniega sentado junto a dos asistentes en un espacio de la Design Week Guatemala", position: "50% 60%" },
+        { src: "/images/trayectoria/design-week-gt-3.jpg", alt: "Marcello Sisniega junto a un estudiante y una lámpara escultórica en la Design Week Guatemala", position: "50% 45%" },
+      ],
+    },
+    {
+      tag: "Premio Nacional de Innovación 2026",
+      title: "Invitado al Premio Nacional de Innovación",
+      body: "Presente en el encuentro que reconoce a los proyectos más innovadores del país.",
+      images: [
+        { src: "/images/trayectoria/premio-nacional-innovacion-2026.jpg", alt: "Marcello Sisniega junto a otro invitado frente a las pantallas del Premio Nacional de Innovación 2026", position: "45% 50%" },
+      ],
+    },
+    {
+      tag: "Evaluación académica · UDV",
+      title: "Evaluador de exámenes privados en la Universidad Da Vinci",
+      body: "Parte del tribunal que evalúa a los estudiantes en su examen privado, uno de los últimos pasos antes de graduarse.",
+      wide: true,
+      images: [
+        { src: "/images/trayectoria/udv-evaluador-privados.jpg", alt: "Selfie de Marcello Sisniega en la Universidad Da Vinci junto a un estudiante que sostiene sus documentos tras el examen privado", position: "50% 15%" },
+      ],
+    },
+    {
+      tag: "Pilas Con Tu Futuro · MINECO-PED",
+      title: "Co-facilitador y creador de los materiales didácticos",
+      body: "Co-facilitó el programa Pilas Con Tu Futuro del Ministerio de Economía y diseñó sus materiales didácticos. Jóvenes en acción durante el taller.",
+      wide: true,
+      images: [
+        { src: "/images/trayectoria/pilas-con-tu-futuro-taller.jpg", alt: "Jóvenes trabajando con notas adhesivas de colores durante el taller Pilas Con Tu Futuro", position: "50% 45%" },
+        { src: "/images/trayectoria/pilas-con-tu-futuro-podio.jpg", alt: "Marcello Sisniega en el podio del Ministerio de Economía presentando material del programa Pilas Con Tu Futuro", position: "50% 32%" },
+        { src: "/images/trayectoria/pilas-con-tu-futuro-banderas.jpg", alt: "Marcello Sisniega junto a las banderas de Guatemala y la Unión Europea en el programa Pilas Con Tu Futuro", position: "50% 40%" },
+      ],
+    },
+    {
+      tag: "Fundación Bi",
+      title: "Facilitador del Reto Nacional de Innovación",
+      body: "Acompañando a los equipos participantes del reto impulsado por Fundación Bi.",
+      images: [
+        { src: "/images/trayectoria/fundacion-bi-reto-nacional.jpg", alt: "Marcello Sisniega junto al trofeo de primer lugar del Reto Nacional de Innovación de Fundación Bi", position: "50% 45%" },
+      ],
+    },
+    {
+      tag: "Programa de Empleo Digno · MINECO · Unión Europea",
+      title: "Junto a Walda Arrecis",
+      body: "Coordinadora del Programa de Empleo Digno del Ministerio de Economía de Guatemala, con apoyo de la Unión Europea.",
+      images: [
+        { src: "/images/trayectoria/mineco-ped-walda-arrecis.jpg", alt: "Marcello Sisniega junto a Walda Arrecis, Coordinadora del Programa de Empleo Digno del Ministerio de Economía de Guatemala", position: "50% 55%" },
+      ],
+    },
+    {
+      tag: "Wolf Mind 2026",
+      title: "Con sus alumnos presentando WIDDI",
+      body: "Acompañando a su equipo de estudiantes en la presentación de su emprendimiento WIDDI en el evento Wolf Mind 2026.",
+      wide: true,
+      images: [
+        { src: "/images/trayectoria/wolf-mind-2026-widdi.jpg", alt: "Selfie de Marcello Sisniega con sus alumnos junto al stand de su emprendimiento WIDDI en Wolf Mind 2026", position: "50% 45%" },
+      ],
+    },
+  ] satisfies Milestone[],
 };
 
 export const speakerReel = {

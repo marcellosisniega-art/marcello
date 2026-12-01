@@ -6,6 +6,7 @@ import Topics from "@/components/sections/Topics";
 import Formats from "@/components/sections/Formats";
 import Experience from "@/components/sections/Experience";
 import SpeakerReel from "@/components/sections/SpeakerReel";
+import Trayectoria from "@/components/sections/Trayectoria";
 import SocialProof from "@/components/sections/SocialProof";
 import CTA from "@/components/sections/CTA";
 import Footer from "@/components/Footer";
@@ -23,6 +24,7 @@ export default function Home() {
         <Topics />
         <Formats />
         <Experience />
+        <Trayectoria />
         <SocialProof />
         <CTA />
       </main>

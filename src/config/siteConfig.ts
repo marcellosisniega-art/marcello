@@ -36,7 +36,7 @@ export const authority = [
   "Experiencia con empresas, universidades y programas de formación",
   "Evaluador de exámenes privados · UDV",
   "Facilitador del Reto Nacional de Innovación · Fundación Bi",
-  "Entrevistado por una universidad de Colombia",
+  "Entrevistado por la Universidad Nacional de Colombia",
 ];
 
 export const problem = {
@@ -181,14 +181,14 @@ export const trayectoria = {
   title: "Aulas, jurados, escenarios y programas nacionales.",
   body: "Docencia, evaluación académica, facilitación y presencia en los espacios donde se discute el futuro de la innovación y el diseño en Guatemala y fuera de ella.",
   stats: [
-    { value: "4", label: "Universidades en las que participa activamente como docente, evaluador y facilitador" },
+    { value: "4", label: "Universidades en Guatemala con participación activa: UFM, UNIS, URL y UDV" },
     { value: "2", label: "Programas nacionales: Reto Nacional de Innovación y Pilas Con Tu Futuro" },
     { value: "38 min", label: "De entrevista internacional como profesional del diseño industrial" },
   ],
   interview: {
-    tag: "Entrevista internacional · Colombia",
-    title: "Entrevistado como profesional del diseño industrial por una universidad de Colombia",
-    body: "Desde Colombia, estudiantes de Diseño Industrial buscaron a Marcello para conocer de primera mano cómo se ejerce el diseño en Guatemala: su formación, su recorrido profesional, los retos del sector y el papel de la inteligencia artificial en la carrera.",
+    tag: "Entrevista internacional · Universidad Nacional de Colombia",
+    title: "Entrevistado como profesional del diseño industrial por la Universidad Nacional de Colombia",
+    body: "Desde la Universidad Nacional de Colombia, estudiantes de Diseño Industrial buscaron a Marcello para conocer de primera mano cómo se ejerce el diseño en Guatemala: su formación, su recorrido profesional, los retos del sector y el papel de la inteligencia artificial en la carrera.",
     meta: "Noviembre 2026 · Google Meet · 38 minutos",
     topics: [
       "Formación académica",
@@ -199,7 +199,7 @@ export const trayectoria = {
     ],
     image: {
       src: "/images/trayectoria/entrevista-colombia.jpg",
-      alt: "Captura de la videollamada de la entrevista: la entrevistadora desde Colombia y Marcello Sisniega en la esquina de la pantalla",
+      alt: "Captura de la videollamada de la entrevista: la entrevistadora de la Universidad Nacional de Colombia y Marcello Sisniega en la esquina de la pantalla",
     },
   },
   milestones: [

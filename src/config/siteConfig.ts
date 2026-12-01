@@ -181,7 +181,7 @@ export const trayectoria = {
   title: "Aulas, jurados, escenarios y programas nacionales.",
   body: "Docencia, evaluación académica, facilitación y presencia en los espacios donde se discute el futuro de la innovación y el diseño en Guatemala y fuera de ella.",
   stats: [
-    { value: "3", label: "Universidades: URL, UDV y una universidad en Colombia" },
+    { value: "4", label: "Universidades en las que participa activamente como docente, evaluador y facilitador" },
     { value: "2", label: "Programas nacionales: Reto Nacional de Innovación y Pilas Con Tu Futuro" },
     { value: "38 min", label: "De entrevista internacional como profesional del diseño industrial" },
   ],
